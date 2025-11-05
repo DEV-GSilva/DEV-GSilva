@@ -10,6 +10,7 @@
 </div>
 
 <div style="display: inline_block"><br>
+  <img align="center" alt="GSilva-FoxPro" height="30" width="40" src="https://github.com/DEV-GSilva/VFP-Compactador-de-Arquivos/blob/master/foxpro.svg">
   <img align="center" alt="GSilva-Csharp" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg">
   <img align="center" alt="GSilva-Angular" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/angular/angular-original.svg">
   <img align="center" alt="GSilva-SQLServer" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sqldeveloper/sqldeveloper-plain.svg">
